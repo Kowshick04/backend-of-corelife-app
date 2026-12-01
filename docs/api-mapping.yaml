@@ -1,0 +1,142 @@
+openapi: 3.1.0
+info:
+  title: Lokmangal Industrial API Backend
+  version: 1.0.0
+  description: Official OpenAPI contract between FastAPI backend and Flutter Leadership Client (Cat 1 + Cat 2).
+servers:
+  - url: http://localhost:8001/api/v1
+    description: Local development backend
+  - url: https://api.auraliss.in/lokmangal/v1
+    description: Production industrial gateway
+
+paths:
+  /points:
+    get:
+      summary: List all 55 equipment telemetry points
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+      parameters:
+        - name: domain
+          in: query
+          schema:
+            type: string
+            enum: [ENERGY, PRODUCTION, MAINTENANCE]
+        - name: area
+          in: query
+          schema:
+            type: string
+      responses:
+        '200':
+          description: List of telemetry points
+
+  /points/{tag_id}:
+    get:
+      summary: Get granular telemetry point by raw or morphed Tag ID
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+      parameters:
+        - name: tag_id
+          in: path
+          required: true
+          schema:
+            type: string
+          example: PT_PRDS_HDR_01
+      responses:
+        '200':
+          description: Point telemetry object
+        '404':
+          description: Tag not found
+
+  /points/stream/live:
+    get:
+      summary: Real-time Server-Sent Events (SSE) telemetry stream (2-second interval)
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+      responses:
+        '200':
+          description: Continuous SSE stream
+
+  /energy/total-load:
+    get:
+      summary: Plant total active 3-phase load (kW)
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+
+  /energy/steam-header/{tag_id}:
+    get:
+      summary: PRDS steam pressure transmitter reading
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+
+  /energy/motors/{tag_id}/electrical:
+    get:
+      summary: Motor 3-phase Amps, Volts, PF, kW
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+
+  /energy/sec:
+    get:
+      summary: Specific Energy Consumption (SEC in kWh/Ton)
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+
+  /production/summary:
+    get:
+      summary: Daily production totalizer and pacing
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+
+  /production/silos/{tag_id}:
+    get:
+      summary: Silo load cell mass and fill percentage
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+
+  /production/process-variables/{tag_id}:
+    get:
+      summary: Critical quality temperature or vacuum
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+
+  /production/valves/{tag_id}:
+    get:
+      summary: Automated valve status and limit switch feedback
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+
+  /maintenance/anomalies:
+    get:
+      summary: Master alarm and anomaly register
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+
+  /maintenance/interlocks/{tag_id}:
+    get:
+      summary: Motor run command, feedback, and trip status
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+
+  /zyren/briefing:
+    get:
+      summary: Zyren natural language executive shift briefing
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+
+  /zyren/pulse:
+    get:
+      summary: Combined executive pulse metrics
+      security:
+        - KeycloakOAuth2: [role_executive_viewer]
+
+components:
+  securitySchemes:
+    KeycloakOAuth2:
+      type: oauth2
+      flows:
+        authorizationCode:
+          authorizationUrl: http://127.0.0.1:8080/realms/lokmangal-realm/protocol/openid-connect/auth
+          tokenUrl: http://127.0.0.1:8080/realms/lokmangal-realm/protocol/openid-connect/token
+          scopes:
+            openid: OpenID Connect
+            profile: User profile
+            email: User email

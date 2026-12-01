@@ -1,0 +1,123 @@
+{
+  "id": "lokmangal-realm",
+  "realm": "lokmangal-realm",
+  "displayName": "Lokmangal Sugar & Jaggery - Auraliss Leadership",
+  "displayNameHtml": "<div class=\"kc-logo-text\"><span>Lokmangal</span> Leadership Portal</div>",
+  "enabled": true,
+  "sslRequired": "external",
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": true,
+  "editUsernameAllowed": false,
+  "accessTokenLifespan": 1800,
+  "ssoSessionIdleTimeout": 86400,
+  "ssoSessionMaxLifespan": 2592000,
+  "roles": {
+    "realm": [
+      {
+        "name": "role_c_suite",
+        "description": "Category 1 \u2014 C-Suite (MD, CEO, CFO, Board) with executive macro & financial visibility"
+      },
+      {
+        "name": "role_plant_head",
+        "description": "Category 2 \u2014 Plant Head & General Manager with operational deep-dive visibility"
+      },
+      {
+        "name": "role_executive_viewer",
+        "description": "Combined Leadership Viewer with read-only access to all 4 plant screens"
+      }
+    ]
+  },
+  "defaultRoles": [
+    "role_executive_viewer"
+  ],
+  "clients": [
+    {
+      "clientId": "lokmangal-mobile-app",
+      "name": "Lokmangal Leadership Flutter Client",
+      "description": "Mobile & Tablet Flutter application with PKCE S256 security",
+      "enabled": true,
+      "clientAuthenticatorType": "client-secret",
+      "redirectUris": [
+        "auraliss-lokmangal://login-callback",
+        "http://localhost:*",
+        "http://127.0.0.1:*",
+        "https://auth.auraliss.in/*"
+      ],
+      "webOrigins": [
+        "*"
+      ],
+      "notBefore": 0,
+      "bearerOnly": false,
+      "consentRequired": false,
+      "standardFlowEnabled": true,
+      "implicitFlowEnabled": false,
+      "directAccessGrantsEnabled": true,
+      "serviceAccountsEnabled": false,
+      "publicClient": true,
+      "frontchannelLogout": false,
+      "protocol": "openid-connect",
+      "attributes": {
+        "pkce.code.challenge.method": "S256",
+        "post.logout.redirect.uris": "auraliss-lokmangal://logout-callback##http://localhost:*##http://127.0.0.1:*",
+        "backchannel.logout.session.required": "true",
+        "backchannel.logout.revoke.offline.tokens": "false"
+      },
+      "defaultClientScopes": [
+        "web-origins",
+        "acr",
+        "profile",
+        "roles",
+        "email"
+      ],
+      "optionalClientScopes": [
+        "address",
+        "phone",
+        "offline_access",
+        "microprofile-jwt"
+      ]
+    },
+    {
+      "clientId": "lokmangal-backend",
+      "name": "Lokmangal Industrial API Backend",
+      "description": "Bearer-only FastAPI backend resource server",
+      "enabled": true,
+      "bearerOnly": true,
+      "protocol": "openid-connect"
+    }
+  ],
+  "users": [
+    {
+      "username": "lokmangal01",
+      "enabled": true,
+      "email": "lokmangal01@lokmangal.com",
+      "firstName": "Lokmangal",
+      "lastName": "Admin",
+      "emailVerified": true,
+      "credentials": [
+        {
+          "type": "password",
+          "value": "Lokmangal@2026",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "role_c_suite",
+        "role_plant_head",
+        "role_executive_viewer"
+      ],
+      "attributes": {
+        "plant_id": [
+          "lokmangal_01"
+        ],
+        "user_category": [
+          "category_1_c_suite"
+        ],
+        "department": [
+          "Plant Operations"
+        ]
+      }
+    }
+  ]
+}

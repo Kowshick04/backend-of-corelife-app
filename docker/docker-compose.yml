@@ -1,0 +1,13 @@
+services:
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.0
+    container_name: lokmangal-keycloak
+    command: start-dev --import-realm
+    environment:
+      KEYCLOAK_ADMIN: kc_admin
+      KEYCLOAK_ADMIN_PASSWORD: rT3pM4lPnzmkTKer6fgl1u25J5gxjLEG
+    ports:
+      - "8280:8080"
+    volumes:
+      - ./keycloak-realm/lokmangal-realm.json:/opt/keycloak/data/import/lokmangal-realm.json:ro
+    restart: unless-stopped

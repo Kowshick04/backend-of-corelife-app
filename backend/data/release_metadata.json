@@ -1,0 +1,25 @@
+{
+  "latest_version": "1.0.2",
+  "latest_version_code": 3,
+  "minimum_supported_version": "1.0.0",
+  "minimum_supported_code": 1,
+  "release_notes": "Boxless SCADA Architecture: Added Steam and Evaporator Brix graphs with hairline neumorphic surfaces.",
+  "apk_filename": "app-arm64-v8a-release.apk",
+  "apk_sha256": "7e760a39e642811dcd7fe2ff4fcb9897f34de84207169e486fa135ba28fdd90f",
+  "release_date": "2026-11-19T04:20:00Z",
+  "mandatory_update": false,
+  "checksums": {
+    "app-arm64-v8a-release.apk": {
+      "sha256": "7e760a39e642811dcd7fe2ff4fcb9897f34de84207169e486fa135ba28fdd90f",
+      "size_mb": 20.55
+    },
+    "app-armeabi-v7a-release.apk": {
+      "sha256": "e1718c3fd3e18a75b5c9f6bf6883e4564682edb674c94b5c6fff7c3f17b9d22e",
+      "size_mb": 18.13
+    },
+    "app-x86_64-release.apk": {
+      "sha256": "ca38ec850f7639e1ba1aafeb5fa4d752eb66f1aed961fa45780277adc5b7ad2d",
+      "size_mb": 21.94
+    }
+  }
+}

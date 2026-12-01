@@ -1,0 +1,1571 @@
+{
+  "version": "1.0.0",
+  "facility": "Lokmangal Sugar & Jaggery",
+  "morphed_facility_id": "AUR_FACILITY_01",
+  "total_equipment": 55,
+  "total_signals": 106,
+  "total_global_metrics": 7,
+  "equipment": {
+    "PT_PRDS_HDR_01": {
+      "morphed_tag": "AUR_PRS_P_ZN01_01",
+      "token": "TK_E5C68BE5",
+      "actual_name": "Pressure transmitter 1",
+      "morphed_name": "Pressure Transmitter [ZN01] Unit #01",
+      "actual_area": "Header (PRDS)",
+      "morphed_zone": "ZN01",
+      "category": "Pressure Transmitter",
+      "domain": "ENERGY",
+      "transform_formula": "V_morphed = V_actual * 98.0665  (Converts kg/cm2 -> kPa)",
+      "reverse_formula": "V_actual = V_morphed / 98.0665"
+    },
+    "PT_PRDS_HDR_02": {
+      "morphed_tag": "AUR_PRS_P_ZN01_02",
+      "token": "TK_6BE03CD8",
+      "actual_name": "Pressure transmitter 2",
+      "morphed_name": "Pressure Transmitter [ZN01] Unit #02",
+      "actual_area": "Header (PRDS)",
+      "morphed_zone": "ZN01",
+      "category": "Pressure Transmitter",
+      "domain": "ENERGY",
+      "transform_formula": "V_morphed = V_actual * 98.0665  (Converts kg/cm2 -> kPa)",
+      "reverse_formula": "V_actual = V_morphed / 98.0665"
+    },
+    "TT_SYR_CLF": {
+      "morphed_tag": "AUR_TMP_T_ZN02_03",
+      "token": "TK_53CFA3FB",
+      "actual_name": "Syrup clarifier temperature",
+      "morphed_name": "Temperature Transmitter [ZN02] Unit #03",
+      "actual_area": "Flotation Clarifier",
+      "morphed_zone": "ZN02",
+      "category": "Temperature Transmitter",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual + 273.15  (Absolute Kelvin scale)",
+      "reverse_formula": "V_actual = V_morphed - 273.15"
+    },
+    "MTR_FCS": {
+      "morphed_tag": "AUR_DRV_V_ZN02_04",
+      "token": "TK_41C0AC29",
+      "actual_name": "Flotation clarifier scraper motor",
+      "morphed_name": "Motor - VFD [ZN02] Unit #04",
+      "actual_area": "Flotation Clarifier",
+      "morphed_zone": "ZN02",
+      "category": "Motor - VFD",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "AV_MLT_TNK": {
+      "morphed_tag": "AUR_VAL_A_ZN03_05",
+      "token": "TK_D7BC65F6",
+      "actual_name": "Melt tank valve",
+      "morphed_name": "Auto Valve [ZN03] Unit #05",
+      "actual_area": "Melt Tank",
+      "morphed_zone": "ZN03",
+      "category": "Auto Valve",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = 1 if status=='OPEN' else 0  (Binary integer)",
+      "reverse_formula": "status = 'OPEN' if V_morphed == 1 else 'CLOSED'"
+    },
+    "TT_PBT": {
+      "morphed_tag": "AUR_TMP_T_ZN04_06",
+      "token": "TK_0A59D883",
+      "actual_name": "PBT temperature",
+      "morphed_name": "Temperature Transmitter [ZN04] Unit #06",
+      "actual_area": "Purity Balance Tank",
+      "morphed_zone": "ZN04",
+      "category": "Temperature Transmitter",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual + 273.15  (Absolute Kelvin scale)",
+      "reverse_formula": "V_actual = V_morphed - 273.15"
+    },
+    "LC_PBT": {
+      "morphed_tag": "AUR_WGT_L_ZN04_07",
+      "token": "TK_69C46757",
+      "actual_name": "PBT load cell",
+      "morphed_name": "Load Cell [ZN04] Unit #07",
+      "actual_area": "Purity Balance Tank",
+      "morphed_zone": "ZN04",
+      "category": "Load Cell",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual * 200.0  (Normalized Index)",
+      "reverse_formula": "V_actual = V_morphed / 200.0"
+    },
+    "MTR_PBT_AGT": {
+      "morphed_tag": "AUR_DRV_D_ZN04_08",
+      "token": "TK_E70A65E9",
+      "actual_name": "PBT agitator motor",
+      "morphed_name": "Motor - DOL [ZN04] Unit #08",
+      "actual_area": "Purity Balance Tank",
+      "morphed_zone": "ZN04",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_PBP_01": {
+      "morphed_tag": "AUR_DRV_D_ZN04_09",
+      "token": "TK_76A076B0",
+      "actual_name": "PBT pump 1",
+      "morphed_name": "Motor - DOL [ZN04] Unit #09",
+      "actual_area": "Purity Balance Tank",
+      "morphed_zone": "ZN04",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_PBP_02": {
+      "morphed_tag": "AUR_DRV_D_ZN04_10",
+      "token": "TK_CB97D561",
+      "actual_name": "PBT pump 2",
+      "morphed_name": "Motor - DOL [ZN04] Unit #10",
+      "actual_area": "Purity Balance Tank",
+      "morphed_zone": "ZN04",
+      "category": "Motor - DOL",
+      "domain": "MAINTENANCE",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "TT_VC": {
+      "morphed_tag": "AUR_TMP_T_ZN05_11",
+      "token": "TK_B0B3B5BD",
+      "actual_name": "VC temperature",
+      "morphed_name": "Temperature Transmitter [ZN05] Unit #11",
+      "actual_area": "Vacuum Concentrator (VC)",
+      "morphed_zone": "ZN05",
+      "category": "Temperature Transmitter",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual + 273.15  (Absolute Kelvin scale)",
+      "reverse_formula": "V_actual = V_morphed - 273.15"
+    },
+    "AV_VC_DIS": {
+      "morphed_tag": "AUR_VAL_A_ZN05_12",
+      "token": "TK_D22BBFE4",
+      "actual_name": "VC discharge valve",
+      "morphed_name": "Auto Valve [ZN05] Unit #12",
+      "actual_area": "Vacuum Concentrator (VC)",
+      "morphed_zone": "ZN05",
+      "category": "Auto Valve",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = 1 if status=='OPEN' else 0  (Binary integer)",
+      "reverse_formula": "status = 'OPEN' if V_morphed == 1 else 'CLOSED'"
+    },
+    "VT_VC": {
+      "morphed_tag": "AUR_VAC_V_ZN05_13",
+      "token": "TK_C663D6A4",
+      "actual_name": "VC vacuum transmitter",
+      "morphed_name": "Vacuum Transmitter [ZN05] Unit #13",
+      "actual_area": "Vacuum Concentrator (VC)",
+      "morphed_zone": "ZN05",
+      "category": "Vacuum Transmitter",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = (V_actual / 760.0) * 100.0  (% of Full Vacuum)",
+      "reverse_formula": "V_actual = (V_morphed / 100.0) * 760.0"
+    },
+    "TT_CST": {
+      "morphed_tag": "AUR_TMP_T_ZN06_14",
+      "token": "TK_CED29026",
+      "actual_name": "Concentrated syrup tank temperature",
+      "morphed_name": "Temperature Transmitter [ZN06] Unit #14",
+      "actual_area": "Concentrated Syrup Tank",
+      "morphed_zone": "ZN06",
+      "category": "Temperature Transmitter",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual + 273.15  (Absolute Kelvin scale)",
+      "reverse_formula": "V_actual = V_morphed - 273.15"
+    },
+    "LT_CST": {
+      "morphed_tag": "AUR_LVL_L_ZN06_15",
+      "token": "TK_E55BC438",
+      "actual_name": "Concentrated syrup tank level transmitter",
+      "morphed_name": "Level Transmitter [ZN06] Unit #15",
+      "actual_area": "Concentrated Syrup Tank",
+      "morphed_zone": "ZN06",
+      "category": "Level Transmitter",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual / 100.0  (Unitless ratio [0.0 - 1.0])",
+      "reverse_formula": "V_actual = V_morphed * 100.0"
+    },
+    "MTR_OP_AGT": {
+      "morphed_tag": "AUR_DRV_V_ZN07_16",
+      "token": "TK_09B2DCBE",
+      "actual_name": "Open pan agitator motor",
+      "morphed_name": "Motor - VFD [ZN07] Unit #16",
+      "actual_area": "Open Pan",
+      "morphed_zone": "ZN07",
+      "category": "Motor - VFD",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "AV_OP_DIS": {
+      "morphed_tag": "AUR_VAL_A_ZN07_17",
+      "token": "TK_4E02C5C7",
+      "actual_name": "Open pan discharge valve",
+      "morphed_name": "Auto Valve [ZN07] Unit #17",
+      "actual_area": "Open Pan",
+      "morphed_zone": "ZN07",
+      "category": "Auto Valve",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = 1 if status=='OPEN' else 0  (Binary integer)",
+      "reverse_formula": "status = 'OPEN' if V_morphed == 1 else 'CLOSED'"
+    },
+    "TT_OP": {
+      "morphed_tag": "AUR_TMP_T_ZN07_18",
+      "token": "TK_9457F897",
+      "actual_name": "Open pan temperature",
+      "morphed_name": "Temperature Transmitter [ZN07] Unit #18",
+      "actual_area": "Open Pan",
+      "morphed_zone": "ZN07",
+      "category": "Temperature Transmitter",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual + 273.15  (Absolute Kelvin scale)",
+      "reverse_formula": "V_actual = V_morphed - 273.15"
+    },
+    "LC_OP": {
+      "morphed_tag": "AUR_WGT_L_ZN07_19",
+      "token": "TK_1D46E60B",
+      "actual_name": "Open pan load cell",
+      "morphed_name": "Load Cell [ZN07] Unit #19",
+      "actual_area": "Open Pan",
+      "morphed_zone": "ZN07",
+      "category": "Load Cell",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual * 200.0  (Normalized Index)",
+      "reverse_formula": "V_actual = V_morphed / 200.0"
+    },
+    "VT_PMM_HDR": {
+      "morphed_tag": "AUR_VAC_V_ZN08_20",
+      "token": "TK_A57EB09E",
+      "actual_name": "PMM header vacuum transmitter",
+      "morphed_name": "Vacuum Transmitter [ZN08] Unit #20",
+      "actual_area": "Powder Maker (PMM)",
+      "morphed_zone": "ZN08",
+      "category": "Vacuum Transmitter",
+      "domain": "ENERGY",
+      "transform_formula": "V_morphed = (V_actual / 760.0) * 100.0  (% of Full Vacuum)",
+      "reverse_formula": "V_actual = (V_morphed / 100.0) * 760.0"
+    },
+    "VT_PMM": {
+      "morphed_tag": "AUR_VAC_V_ZN08_21",
+      "token": "TK_4BBC6D54",
+      "actual_name": "PMM vacuum transmitter",
+      "morphed_name": "Vacuum Transmitter [ZN08] Unit #21",
+      "actual_area": "Powder Maker (PMM)",
+      "morphed_zone": "ZN08",
+      "category": "Vacuum Transmitter",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = (V_actual / 760.0) * 100.0  (% of Full Vacuum)",
+      "reverse_formula": "V_actual = (V_morphed / 100.0) * 760.0"
+    },
+    "AV_PMM_IN": {
+      "morphed_tag": "AUR_VAL_A_ZN08_22",
+      "token": "TK_ADBF2C76",
+      "actual_name": "PMM inlet valve",
+      "morphed_name": "Auto Valve [ZN08] Unit #22",
+      "actual_area": "Powder Maker (PMM)",
+      "morphed_zone": "ZN08",
+      "category": "Auto Valve",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = 1 if status=='OPEN' else 0  (Binary integer)",
+      "reverse_formula": "status = 'OPEN' if V_morphed == 1 else 'CLOSED'"
+    },
+    "AV_PMM_VB": {
+      "morphed_tag": "AUR_VAL_A_ZN08_23",
+      "token": "TK_BEF6E787",
+      "actual_name": "PMM vacuum break valve",
+      "morphed_name": "Auto Valve [ZN08] Unit #23",
+      "actual_area": "Powder Maker (PMM)",
+      "morphed_zone": "ZN08",
+      "category": "Auto Valve",
+      "domain": "MAINTENANCE",
+      "transform_formula": "V_morphed = 1 if status=='OPEN' else 0  (Binary integer)",
+      "reverse_formula": "status = 'OPEN' if V_morphed == 1 else 'CLOSED'"
+    },
+    "AV_PMM_VIN": {
+      "morphed_tag": "AUR_VAL_A_ZN08_24",
+      "token": "TK_6C43F89E",
+      "actual_name": "PMM vacuum-in valve",
+      "morphed_name": "Auto Valve [ZN08] Unit #24",
+      "actual_area": "Powder Maker (PMM)",
+      "morphed_zone": "ZN08",
+      "category": "Auto Valve",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = 1 if status=='OPEN' else 0  (Binary integer)",
+      "reverse_formula": "status = 'OPEN' if V_morphed == 1 else 'CLOSED'"
+    },
+    "MTR_PMM_GBM": {
+      "morphed_tag": "AUR_DRV_V_ZN08_25",
+      "token": "TK_39D6A1A9",
+      "actual_name": "PMM gearbox motor",
+      "morphed_name": "Motor - VFD [ZN08] Unit #25",
+      "actual_area": "Powder Maker (PMM)",
+      "morphed_zone": "ZN08",
+      "category": "Motor - VFD",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_PMM_VP": {
+      "morphed_tag": "AUR_DRV_V_ZN08_26",
+      "token": "TK_E0BAB43F",
+      "actual_name": "PMM vacuum pump motor",
+      "morphed_name": "Motor - VFD [ZN08] Unit #26",
+      "actual_area": "Powder Maker (PMM)",
+      "morphed_zone": "ZN08",
+      "category": "Motor - VFD",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "LC_PMM": {
+      "morphed_tag": "AUR_WGT_L_ZN08_27",
+      "token": "TK_A9AA640A",
+      "actual_name": "PMM load cell",
+      "morphed_name": "Load Cell [ZN08] Unit #27",
+      "actual_area": "Powder Maker (PMM)",
+      "morphed_zone": "ZN08",
+      "category": "Load Cell",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual * 200.0  (Normalized Index)",
+      "reverse_formula": "V_actual = V_morphed / 200.0"
+    },
+    "PMM_DIS_CYN": {
+      "morphed_tag": "AUR_DEV_X_ZN08_28",
+      "token": "TK_43DE9424",
+      "actual_name": "PMM discharge (cyclone/conveyor?)",
+      "morphed_name": "To be confirmed [ZN08] Unit #28",
+      "actual_area": "Powder Maker (PMM)",
+      "morphed_zone": "ZN08",
+      "category": "To be confirmed",
+      "domain": "PRODUCTION",
+      "transform_formula": "Normalized",
+      "reverse_formula": "Direct"
+    },
+    "MTR_POC": {
+      "morphed_tag": "AUR_DRV_D_ZN09_29",
+      "token": "TK_D7FA3FE6",
+      "actual_name": "Powder outlet conveyor motor",
+      "morphed_name": "Motor - DOL [ZN09] Unit #29",
+      "actual_area": "Lumps Handling",
+      "morphed_zone": "ZN09",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_GRD": {
+      "morphed_tag": "AUR_DRV_D_ZN10_30",
+      "token": "TK_9DC3D4FC",
+      "actual_name": "Grader motor",
+      "morphed_name": "Motor - DOL [ZN10] Unit #30",
+      "actual_area": "Grader",
+      "morphed_zone": "ZN10",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_MLB": {
+      "morphed_tag": "AUR_DRV_D_ZN10_31",
+      "token": "TK_B49360C8",
+      "actual_name": "Manual lumps breaker motor",
+      "morphed_name": "Motor - DOL [ZN10] Unit #31",
+      "actual_area": "Grader",
+      "morphed_zone": "ZN10",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_CONT_LB": {
+      "morphed_tag": "AUR_DRV_V_ZN09_32",
+      "token": "TK_4940583F",
+      "actual_name": "Continuous lumps breaker motor",
+      "morphed_name": "Motor - VFD [ZN09] Unit #32",
+      "actual_area": "Lumps Handling",
+      "morphed_zone": "ZN09",
+      "category": "Motor - VFD",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_LCV": {
+      "morphed_tag": "AUR_DRV_D_ZN09_33",
+      "token": "TK_6077E673",
+      "actual_name": "Lumps conveyor motor",
+      "morphed_name": "Motor - DOL [ZN09] Unit #33",
+      "actual_area": "Lumps Handling",
+      "morphed_zone": "ZN09",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_BEL": {
+      "morphed_tag": "AUR_DRV_D_ZN11_34",
+      "token": "TK_EF616DEB",
+      "actual_name": "Bucket elevator motor",
+      "morphed_name": "Motor - DOL [ZN11] Unit #34",
+      "actual_area": "Bucket Elevator",
+      "morphed_zone": "ZN11",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_SSD_01": {
+      "morphed_tag": "AUR_DRV_D_ZN12_35",
+      "token": "TK_D28510A4",
+      "actual_name": "Silo screw discharge 1",
+      "morphed_name": "Motor - DOL [ZN12] Unit #35",
+      "actual_area": "Silos",
+      "morphed_zone": "ZN12",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_SSV_01": {
+      "morphed_tag": "AUR_DRV_D_ZN12_36",
+      "token": "TK_34B57E7D",
+      "actual_name": "Silo screw vibrator 1",
+      "morphed_name": "Motor - DOL [ZN12] Unit #36",
+      "actual_area": "Silos",
+      "morphed_zone": "ZN12",
+      "category": "Motor - DOL",
+      "domain": "MAINTENANCE",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "LC_BIN_01": {
+      "morphed_tag": "AUR_WGT_L_ZN12_37",
+      "token": "TK_9E53100C",
+      "actual_name": "Bin 1 load cell",
+      "morphed_name": "Load Cell [ZN12] Unit #37",
+      "actual_area": "Silos",
+      "morphed_zone": "ZN12",
+      "category": "Load Cell",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual * 200.0  (Normalized Index)",
+      "reverse_formula": "V_actual = V_morphed / 200.0"
+    },
+    "MTR_SSD_02": {
+      "morphed_tag": "AUR_DRV_D_ZN12_38",
+      "token": "TK_04BCDB16",
+      "actual_name": "Silo screw discharge 2",
+      "morphed_name": "Motor - DOL [ZN12] Unit #38",
+      "actual_area": "Silos",
+      "morphed_zone": "ZN12",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_SSV_02": {
+      "morphed_tag": "AUR_DRV_D_ZN12_39",
+      "token": "TK_2B7DC988",
+      "actual_name": "Silo screw vibrator 2",
+      "morphed_name": "Motor - DOL [ZN12] Unit #39",
+      "actual_area": "Silos",
+      "morphed_zone": "ZN12",
+      "category": "Motor - DOL",
+      "domain": "MAINTENANCE",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "LC_BIN_02": {
+      "morphed_tag": "AUR_WGT_L_ZN12_40",
+      "token": "TK_CB5BBD04",
+      "actual_name": "Bin 2 load cell",
+      "morphed_name": "Load Cell [ZN12] Unit #40",
+      "actual_area": "Silos",
+      "morphed_zone": "ZN12",
+      "category": "Load Cell",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual * 200.0  (Normalized Index)",
+      "reverse_formula": "V_actual = V_morphed / 200.0"
+    },
+    "MTR_SFD": {
+      "morphed_tag": "AUR_DRV_D_ZN13_41",
+      "token": "TK_F48AC3DD",
+      "actual_name": "Supply feeder (packing machine) motor",
+      "morphed_name": "Motor - DOL [ZN13] Unit #41",
+      "actual_area": "Packing / Supply Feeder",
+      "morphed_zone": "ZN13",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_SFA": {
+      "morphed_tag": "AUR_DRV_D_ZN14_42",
+      "token": "TK_9D7AACC7",
+      "actual_name": "Sugar feed auger motor",
+      "morphed_name": "Motor - DOL [ZN14] Unit #42",
+      "actual_area": "Sugar Feed",
+      "morphed_zone": "ZN14",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "AV_DMRO_IN": {
+      "morphed_tag": "AUR_VAL_A_ZN15_43",
+      "token": "TK_2D38DE6E",
+      "actual_name": "DM/RO water inlet valve",
+      "morphed_name": "Auto Valve [ZN15] Unit #43",
+      "actual_area": "Invert Syrup",
+      "morphed_zone": "ZN15",
+      "category": "Auto Valve",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = 1 if status=='OPEN' else 0  (Binary integer)",
+      "reverse_formula": "status = 'OPEN' if V_morphed == 1 else 'CLOSED'"
+    },
+    "MTR_ISA": {
+      "morphed_tag": "AUR_DRV_D_ZN15_44",
+      "token": "TK_9A7222D7",
+      "actual_name": "Invert syrup agitator motor",
+      "morphed_name": "Motor - DOL [ZN15] Unit #44",
+      "actual_area": "Invert Syrup",
+      "morphed_zone": "ZN15",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "LC_IS": {
+      "morphed_tag": "AUR_WGT_L_ZN15_45",
+      "token": "TK_032F8EBE",
+      "actual_name": "Invert syrup load cell",
+      "morphed_name": "Load Cell [ZN15] Unit #45",
+      "actual_area": "Invert Syrup",
+      "morphed_zone": "ZN15",
+      "category": "Load Cell",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual * 200.0  (Normalized Index)",
+      "reverse_formula": "V_actual = V_morphed / 200.0"
+    },
+    "TT_INV": {
+      "morphed_tag": "AUR_TMP_T_ZN15_46",
+      "token": "TK_DB813442",
+      "actual_name": "Invert tank temperature",
+      "morphed_name": "Temperature Transmitter [ZN15] Unit #46",
+      "actual_area": "Invert Syrup",
+      "morphed_zone": "ZN15",
+      "category": "Temperature Transmitter",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual + 273.15  (Absolute Kelvin scale)",
+      "reverse_formula": "V_actual = V_morphed - 273.15"
+    },
+    "MTR_ISP_01": {
+      "morphed_tag": "AUR_DRV_D_ZN15_47",
+      "token": "TK_DDBAC8CC",
+      "actual_name": "Invert syrup pump 1",
+      "morphed_name": "Motor - DOL [ZN15] Unit #47",
+      "actual_area": "Invert Syrup",
+      "morphed_zone": "ZN15",
+      "category": "Motor - DOL",
+      "domain": "PRODUCTION",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_ISP_02": {
+      "morphed_tag": "AUR_DRV_D_ZN15_48",
+      "token": "TK_D87A4763",
+      "actual_name": "Invert syrup pump 2",
+      "morphed_name": "Motor - DOL [ZN15] Unit #48",
+      "actual_area": "Invert Syrup",
+      "morphed_zone": "ZN15",
+      "category": "Motor - DOL",
+      "domain": "MAINTENANCE",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "TT_HWT": {
+      "morphed_tag": "AUR_TMP_T_ZN16_49",
+      "token": "TK_5A22DC22",
+      "actual_name": "Hot water tank temperature",
+      "morphed_name": "Temperature Transmitter [ZN16] Unit #49",
+      "actual_area": "Hot Water",
+      "morphed_zone": "ZN16",
+      "category": "Temperature Transmitter",
+      "domain": "ENERGY",
+      "transform_formula": "V_morphed = V_actual + 273.15  (Absolute Kelvin scale)",
+      "reverse_formula": "V_actual = V_morphed - 273.15"
+    },
+    "LT_HWT": {
+      "morphed_tag": "AUR_LVL_L_ZN16_50",
+      "token": "TK_2A242980",
+      "actual_name": "Hot water tank level transmitter",
+      "morphed_name": "Level Transmitter [ZN16] Unit #50",
+      "actual_area": "Hot Water",
+      "morphed_zone": "ZN16",
+      "category": "Level Transmitter",
+      "domain": "ENERGY",
+      "transform_formula": "V_morphed = V_actual / 100.0  (Unitless ratio [0.0 - 1.0])",
+      "reverse_formula": "V_actual = V_morphed * 100.0"
+    },
+    "MTR_HWP": {
+      "morphed_tag": "AUR_DRV_D_ZN16_51",
+      "token": "TK_31C1F8B2",
+      "actual_name": "Hot water pump motor",
+      "morphed_name": "Motor - DOL [ZN16] Unit #51",
+      "actual_area": "Hot Water",
+      "morphed_zone": "ZN16",
+      "category": "Motor - DOL",
+      "domain": "ENERGY",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "TT_STG": {
+      "morphed_tag": "AUR_TMP_T_ZN17_52",
+      "token": "TK_164F4E81",
+      "actual_name": "Storage tank temperature",
+      "morphed_name": "Temperature Transmitter [ZN17] Unit #52",
+      "actual_area": "Storage Tank",
+      "morphed_zone": "ZN17",
+      "category": "Temperature Transmitter",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual + 273.15  (Absolute Kelvin scale)",
+      "reverse_formula": "V_actual = V_morphed - 273.15"
+    },
+    "LC_STG": {
+      "morphed_tag": "AUR_WGT_L_ZN17_53",
+      "token": "TK_3DC039E1",
+      "actual_name": "Storage tank load cell",
+      "morphed_name": "Load Cell [ZN17] Unit #53",
+      "actual_area": "Storage Tank",
+      "morphed_zone": "ZN17",
+      "category": "Load Cell",
+      "domain": "PRODUCTION",
+      "transform_formula": "V_morphed = V_actual * 200.0  (Normalized Index)",
+      "reverse_formula": "V_actual = V_morphed / 200.0"
+    },
+    "MTR_CTF": {
+      "morphed_tag": "AUR_DRV_D_ZN18_54",
+      "token": "TK_D8DE59CF",
+      "actual_name": "Cooling tower fan motor",
+      "morphed_name": "Motor - DOL [ZN18] Unit #54",
+      "actual_area": "Cooling Tower",
+      "morphed_zone": "ZN18",
+      "category": "Motor - DOL",
+      "domain": "ENERGY",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    },
+    "MTR_CWP": {
+      "morphed_tag": "AUR_DRV_D_ZN18_55",
+      "token": "TK_2C562D75",
+      "actual_name": "Circulation (cold water) pump motor",
+      "morphed_name": "Motor - DOL [ZN18] Unit #55",
+      "actual_area": "Cooling Tower",
+      "morphed_zone": "ZN18",
+      "category": "Motor - DOL",
+      "domain": "ENERGY",
+      "transform_formula": "Status: 1/0 | Current: I_morphed = I_actual * 1.5",
+      "reverse_formula": "Status: Working/Standby | I_actual = I_morphed / 1.5"
+    }
+  },
+  "signals": {
+    "MTR_FCS_RUNC": {
+      "morphed_sig": "AUR_DRV_V_ZN02_04_RUNC",
+      "token": "SIG_CD38F124",
+      "parent_actual": "MTR_FCS",
+      "parent_morphed": "AUR_DRV_V_ZN02_04",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_FCS_TRIP": {
+      "morphed_sig": "AUR_DRV_V_ZN02_04_TRIP",
+      "token": "SIG_04D86F36",
+      "parent_actual": "MTR_FCS",
+      "parent_morphed": "AUR_DRV_V_ZN02_04",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_FCS_RUNFB": {
+      "morphed_sig": "AUR_DRV_V_ZN02_04_RUNFB",
+      "token": "SIG_DCDD4BCC",
+      "parent_actual": "MTR_FCS",
+      "parent_morphed": "AUR_DRV_V_ZN02_04",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_FCS_SPDREF": {
+      "morphed_sig": "AUR_DRV_V_ZN02_04_SPDREF",
+      "token": "SIG_8389883D",
+      "parent_actual": "MTR_FCS",
+      "parent_morphed": "AUR_DRV_V_ZN02_04",
+      "encoding": "Scaled Speed: Normalized RPM (0 - 1000)",
+      "de_morph_rule": "RPM_actual = (V_morphed / 1000.0) * Max_RPM"
+    },
+    "MTR_FCS_SPDFB": {
+      "morphed_sig": "AUR_DRV_V_ZN02_04_SPDFB",
+      "token": "SIG_AB3A9131",
+      "parent_actual": "MTR_FCS",
+      "parent_morphed": "AUR_DRV_V_ZN02_04",
+      "encoding": "Scaled Speed: Normalized RPM (0 - 1000)",
+      "de_morph_rule": "RPM_actual = (V_morphed / 1000.0) * Max_RPM"
+    },
+    "AV_MLT_TNK_OPENC": {
+      "morphed_sig": "AUR_VAL_A_ZN03_05_OPENC",
+      "token": "SIG_4D8D395E",
+      "parent_actual": "AV_MLT_TNK",
+      "parent_morphed": "AUR_VAL_A_ZN03_05",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_MLT_TNK_OPENFB": {
+      "morphed_sig": "AUR_VAL_A_ZN03_05_OPENFB",
+      "token": "SIG_C7C72FF1",
+      "parent_actual": "AV_MLT_TNK",
+      "parent_morphed": "AUR_VAL_A_ZN03_05",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_MLT_TNK_CLOSEFB": {
+      "morphed_sig": "AUR_VAL_A_ZN03_05_CLOSEFB",
+      "token": "SIG_FFCBE604",
+      "parent_actual": "AV_MLT_TNK",
+      "parent_morphed": "AUR_VAL_A_ZN03_05",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_CLOSED, 0 = OPEN",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PBT_AGT_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN04_08_RUNC",
+      "token": "SIG_D47AE1E5",
+      "parent_actual": "MTR_PBT_AGT",
+      "parent_morphed": "AUR_DRV_D_ZN04_08",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PBT_AGT_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN04_08_TRIP",
+      "token": "SIG_35402A07",
+      "parent_actual": "MTR_PBT_AGT",
+      "parent_morphed": "AUR_DRV_D_ZN04_08",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PBT_AGT_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN04_08_RUNFB",
+      "token": "SIG_C1549689",
+      "parent_actual": "MTR_PBT_AGT",
+      "parent_morphed": "AUR_DRV_D_ZN04_08",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PBP_01_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN04_09_RUNC",
+      "token": "SIG_A950E432",
+      "parent_actual": "MTR_PBP_01",
+      "parent_morphed": "AUR_DRV_D_ZN04_09",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PBP_01_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN04_09_TRIP",
+      "token": "SIG_CC1125FD",
+      "parent_actual": "MTR_PBP_01",
+      "parent_morphed": "AUR_DRV_D_ZN04_09",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PBP_01_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN04_09_RUNFB",
+      "token": "SIG_0156FB1F",
+      "parent_actual": "MTR_PBP_01",
+      "parent_morphed": "AUR_DRV_D_ZN04_09",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PBP_02_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN04_10_RUNC",
+      "token": "SIG_09E312DE",
+      "parent_actual": "MTR_PBP_02",
+      "parent_morphed": "AUR_DRV_D_ZN04_10",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PBP_02_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN04_10_TRIP",
+      "token": "SIG_6647C6D3",
+      "parent_actual": "MTR_PBP_02",
+      "parent_morphed": "AUR_DRV_D_ZN04_10",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PBP_02_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN04_10_RUNFB",
+      "token": "SIG_A9091964",
+      "parent_actual": "MTR_PBP_02",
+      "parent_morphed": "AUR_DRV_D_ZN04_10",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_VC_DIS_OPENC": {
+      "morphed_sig": "AUR_VAL_A_ZN05_12_OPENC",
+      "token": "SIG_C7E4ABAF",
+      "parent_actual": "AV_VC_DIS",
+      "parent_morphed": "AUR_VAL_A_ZN05_12",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_VC_DIS_OPENFB": {
+      "morphed_sig": "AUR_VAL_A_ZN05_12_OPENFB",
+      "token": "SIG_96947182",
+      "parent_actual": "AV_VC_DIS",
+      "parent_morphed": "AUR_VAL_A_ZN05_12",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_VC_DIS_CLOSEFB": {
+      "morphed_sig": "AUR_VAL_A_ZN05_12_CLOSEFB",
+      "token": "SIG_B9EE0811",
+      "parent_actual": "AV_VC_DIS",
+      "parent_morphed": "AUR_VAL_A_ZN05_12",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_CLOSED, 0 = OPEN",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_OP_AGT_RUNC": {
+      "morphed_sig": "AUR_DRV_V_ZN07_16_RUNC",
+      "token": "SIG_BFBD34F6",
+      "parent_actual": "MTR_OP_AGT",
+      "parent_morphed": "AUR_DRV_V_ZN07_16",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_OP_AGT_TRIP": {
+      "morphed_sig": "AUR_DRV_V_ZN07_16_TRIP",
+      "token": "SIG_751ADD58",
+      "parent_actual": "MTR_OP_AGT",
+      "parent_morphed": "AUR_DRV_V_ZN07_16",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_OP_AGT_RUNFB": {
+      "morphed_sig": "AUR_DRV_V_ZN07_16_RUNFB",
+      "token": "SIG_56A727C3",
+      "parent_actual": "MTR_OP_AGT",
+      "parent_morphed": "AUR_DRV_V_ZN07_16",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_OP_AGT_SPDREF": {
+      "morphed_sig": "AUR_DRV_V_ZN07_16_SPDREF",
+      "token": "SIG_9F4547D7",
+      "parent_actual": "MTR_OP_AGT",
+      "parent_morphed": "AUR_DRV_V_ZN07_16",
+      "encoding": "Scaled Speed: Normalized RPM (0 - 1000)",
+      "de_morph_rule": "RPM_actual = (V_morphed / 1000.0) * Max_RPM"
+    },
+    "MTR_OP_AGT_SPDFB": {
+      "morphed_sig": "AUR_DRV_V_ZN07_16_SPDFB",
+      "token": "SIG_90764AC8",
+      "parent_actual": "MTR_OP_AGT",
+      "parent_morphed": "AUR_DRV_V_ZN07_16",
+      "encoding": "Scaled Speed: Normalized RPM (0 - 1000)",
+      "de_morph_rule": "RPM_actual = (V_morphed / 1000.0) * Max_RPM"
+    },
+    "AV_OP_DIS_OPENC": {
+      "morphed_sig": "AUR_VAL_A_ZN07_17_OPENC",
+      "token": "SIG_302232D0",
+      "parent_actual": "AV_OP_DIS",
+      "parent_morphed": "AUR_VAL_A_ZN07_17",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_OP_DIS_OPENFB": {
+      "morphed_sig": "AUR_VAL_A_ZN07_17_OPENFB",
+      "token": "SIG_925D0AEA",
+      "parent_actual": "AV_OP_DIS",
+      "parent_morphed": "AUR_VAL_A_ZN07_17",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_OP_DIS_CLOSEFB": {
+      "morphed_sig": "AUR_VAL_A_ZN07_17_CLOSEFB",
+      "token": "SIG_3DD1F3AA",
+      "parent_actual": "AV_OP_DIS",
+      "parent_morphed": "AUR_VAL_A_ZN07_17",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_CLOSED, 0 = OPEN",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_PMM_IN_OPENC": {
+      "morphed_sig": "AUR_VAL_A_ZN08_22_OPENC",
+      "token": "SIG_5F94269A",
+      "parent_actual": "AV_PMM_IN",
+      "parent_morphed": "AUR_VAL_A_ZN08_22",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_PMM_IN_OPENFB": {
+      "morphed_sig": "AUR_VAL_A_ZN08_22_OPENFB",
+      "token": "SIG_ED9C2951",
+      "parent_actual": "AV_PMM_IN",
+      "parent_morphed": "AUR_VAL_A_ZN08_22",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_PMM_IN_CLOSEFB": {
+      "morphed_sig": "AUR_VAL_A_ZN08_22_CLOSEFB",
+      "token": "SIG_DAA6FBF7",
+      "parent_actual": "AV_PMM_IN",
+      "parent_morphed": "AUR_VAL_A_ZN08_22",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_CLOSED, 0 = OPEN",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_PMM_VB_OPENC": {
+      "morphed_sig": "AUR_VAL_A_ZN08_23_OPENC",
+      "token": "SIG_85D3F362",
+      "parent_actual": "AV_PMM_VB",
+      "parent_morphed": "AUR_VAL_A_ZN08_23",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_PMM_VB_OPENFB": {
+      "morphed_sig": "AUR_VAL_A_ZN08_23_OPENFB",
+      "token": "SIG_21A30200",
+      "parent_actual": "AV_PMM_VB",
+      "parent_morphed": "AUR_VAL_A_ZN08_23",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_PMM_VB_CLOSEFB": {
+      "morphed_sig": "AUR_VAL_A_ZN08_23_CLOSEFB",
+      "token": "SIG_6C679194",
+      "parent_actual": "AV_PMM_VB",
+      "parent_morphed": "AUR_VAL_A_ZN08_23",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_CLOSED, 0 = OPEN",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_PMM_VIN_OPENC": {
+      "morphed_sig": "AUR_VAL_A_ZN08_24_OPENC",
+      "token": "SIG_9E8D2B1F",
+      "parent_actual": "AV_PMM_VIN",
+      "parent_morphed": "AUR_VAL_A_ZN08_24",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_PMM_VIN_OPENFB": {
+      "morphed_sig": "AUR_VAL_A_ZN08_24_OPENFB",
+      "token": "SIG_327F1463",
+      "parent_actual": "AV_PMM_VIN",
+      "parent_morphed": "AUR_VAL_A_ZN08_24",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_PMM_VIN_CLOSEFB": {
+      "morphed_sig": "AUR_VAL_A_ZN08_24_CLOSEFB",
+      "token": "SIG_7167193A",
+      "parent_actual": "AV_PMM_VIN",
+      "parent_morphed": "AUR_VAL_A_ZN08_24",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_CLOSED, 0 = OPEN",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PMM_GBM_RUNC": {
+      "morphed_sig": "AUR_DRV_V_ZN08_25_RUNC",
+      "token": "SIG_3C2A58E7",
+      "parent_actual": "MTR_PMM_GBM",
+      "parent_morphed": "AUR_DRV_V_ZN08_25",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PMM_GBM_TRIP": {
+      "morphed_sig": "AUR_DRV_V_ZN08_25_TRIP",
+      "token": "SIG_1796E69C",
+      "parent_actual": "MTR_PMM_GBM",
+      "parent_morphed": "AUR_DRV_V_ZN08_25",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PMM_GBM_RUNFB": {
+      "morphed_sig": "AUR_DRV_V_ZN08_25_RUNFB",
+      "token": "SIG_B9DEF3A9",
+      "parent_actual": "MTR_PMM_GBM",
+      "parent_morphed": "AUR_DRV_V_ZN08_25",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PMM_GBM_SPDREF": {
+      "morphed_sig": "AUR_DRV_V_ZN08_25_SPDREF",
+      "token": "SIG_160D4DA4",
+      "parent_actual": "MTR_PMM_GBM",
+      "parent_morphed": "AUR_DRV_V_ZN08_25",
+      "encoding": "Scaled Speed: Normalized RPM (0 - 1000)",
+      "de_morph_rule": "RPM_actual = (V_morphed / 1000.0) * Max_RPM"
+    },
+    "MTR_PMM_GBM_SPDFB": {
+      "morphed_sig": "AUR_DRV_V_ZN08_25_SPDFB",
+      "token": "SIG_B413C74D",
+      "parent_actual": "MTR_PMM_GBM",
+      "parent_morphed": "AUR_DRV_V_ZN08_25",
+      "encoding": "Scaled Speed: Normalized RPM (0 - 1000)",
+      "de_morph_rule": "RPM_actual = (V_morphed / 1000.0) * Max_RPM"
+    },
+    "MTR_PMM_VP_RUNC": {
+      "morphed_sig": "AUR_DRV_V_ZN08_26_RUNC",
+      "token": "SIG_76099F0C",
+      "parent_actual": "MTR_PMM_VP",
+      "parent_morphed": "AUR_DRV_V_ZN08_26",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PMM_VP_TRIP": {
+      "morphed_sig": "AUR_DRV_V_ZN08_26_TRIP",
+      "token": "SIG_4DBC5318",
+      "parent_actual": "MTR_PMM_VP",
+      "parent_morphed": "AUR_DRV_V_ZN08_26",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PMM_VP_RUNFB": {
+      "morphed_sig": "AUR_DRV_V_ZN08_26_RUNFB",
+      "token": "SIG_F5AB0CB9",
+      "parent_actual": "MTR_PMM_VP",
+      "parent_morphed": "AUR_DRV_V_ZN08_26",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_PMM_VP_SPDREF": {
+      "morphed_sig": "AUR_DRV_V_ZN08_26_SPDREF",
+      "token": "SIG_CA4C3008",
+      "parent_actual": "MTR_PMM_VP",
+      "parent_morphed": "AUR_DRV_V_ZN08_26",
+      "encoding": "Scaled Speed: Normalized RPM (0 - 1000)",
+      "de_morph_rule": "RPM_actual = (V_morphed / 1000.0) * Max_RPM"
+    },
+    "MTR_PMM_VP_SPDFB": {
+      "morphed_sig": "AUR_DRV_V_ZN08_26_SPDFB",
+      "token": "SIG_E84CB3B1",
+      "parent_actual": "MTR_PMM_VP",
+      "parent_morphed": "AUR_DRV_V_ZN08_26",
+      "encoding": "Scaled Speed: Normalized RPM (0 - 1000)",
+      "de_morph_rule": "RPM_actual = (V_morphed / 1000.0) * Max_RPM"
+    },
+    "MTR_POC_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN09_29_RUNC",
+      "token": "SIG_45BB2C56",
+      "parent_actual": "MTR_POC",
+      "parent_morphed": "AUR_DRV_D_ZN09_29",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_POC_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN09_29_TRIP",
+      "token": "SIG_F70BF139",
+      "parent_actual": "MTR_POC",
+      "parent_morphed": "AUR_DRV_D_ZN09_29",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_POC_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN09_29_RUNFB",
+      "token": "SIG_C52EC133",
+      "parent_actual": "MTR_POC",
+      "parent_morphed": "AUR_DRV_D_ZN09_29",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_GRD_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN10_30_RUNC",
+      "token": "SIG_2199A116",
+      "parent_actual": "MTR_GRD",
+      "parent_morphed": "AUR_DRV_D_ZN10_30",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_GRD_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN10_30_TRIP",
+      "token": "SIG_72A7AFC8",
+      "parent_actual": "MTR_GRD",
+      "parent_morphed": "AUR_DRV_D_ZN10_30",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_GRD_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN10_30_RUNFB",
+      "token": "SIG_FDF3CE8D",
+      "parent_actual": "MTR_GRD",
+      "parent_morphed": "AUR_DRV_D_ZN10_30",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_MLB_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN10_31_RUNC",
+      "token": "SIG_8DFF213F",
+      "parent_actual": "MTR_MLB",
+      "parent_morphed": "AUR_DRV_D_ZN10_31",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_MLB_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN10_31_TRIP",
+      "token": "SIG_BDBB4508",
+      "parent_actual": "MTR_MLB",
+      "parent_morphed": "AUR_DRV_D_ZN10_31",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_MLB_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN10_31_RUNFB",
+      "token": "SIG_02DDEAE3",
+      "parent_actual": "MTR_MLB",
+      "parent_morphed": "AUR_DRV_D_ZN10_31",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_CONT_LB_RUNC": {
+      "morphed_sig": "AUR_DRV_V_ZN09_32_RUNC",
+      "token": "SIG_872AA14C",
+      "parent_actual": "MTR_CONT_LB",
+      "parent_morphed": "AUR_DRV_V_ZN09_32",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_CONT_LB_TRIP": {
+      "morphed_sig": "AUR_DRV_V_ZN09_32_TRIP",
+      "token": "SIG_3D6B8AE0",
+      "parent_actual": "MTR_CONT_LB",
+      "parent_morphed": "AUR_DRV_V_ZN09_32",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_CONT_LB_RUNFB": {
+      "morphed_sig": "AUR_DRV_V_ZN09_32_RUNFB",
+      "token": "SIG_8A91925A",
+      "parent_actual": "MTR_CONT_LB",
+      "parent_morphed": "AUR_DRV_V_ZN09_32",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_CONT_LB_SPDREF": {
+      "morphed_sig": "AUR_DRV_V_ZN09_32_SPDREF",
+      "token": "SIG_31F9D3F7",
+      "parent_actual": "MTR_CONT_LB",
+      "parent_morphed": "AUR_DRV_V_ZN09_32",
+      "encoding": "Scaled Speed: Normalized RPM (0 - 1000)",
+      "de_morph_rule": "RPM_actual = (V_morphed / 1000.0) * Max_RPM"
+    },
+    "MTR_CONT_LB_SPDFB": {
+      "morphed_sig": "AUR_DRV_V_ZN09_32_SPDFB",
+      "token": "SIG_82DDC306",
+      "parent_actual": "MTR_CONT_LB",
+      "parent_morphed": "AUR_DRV_V_ZN09_32",
+      "encoding": "Scaled Speed: Normalized RPM (0 - 1000)",
+      "de_morph_rule": "RPM_actual = (V_morphed / 1000.0) * Max_RPM"
+    },
+    "MTR_LCV_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN09_33_RUNC",
+      "token": "SIG_56696AD4",
+      "parent_actual": "MTR_LCV",
+      "parent_morphed": "AUR_DRV_D_ZN09_33",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_LCV_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN09_33_TRIP",
+      "token": "SIG_1E3AA870",
+      "parent_actual": "MTR_LCV",
+      "parent_morphed": "AUR_DRV_D_ZN09_33",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_LCV_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN09_33_RUNFB",
+      "token": "SIG_C9BBEC37",
+      "parent_actual": "MTR_LCV",
+      "parent_morphed": "AUR_DRV_D_ZN09_33",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_BEL_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN11_34_RUNC",
+      "token": "SIG_8C952CAD",
+      "parent_actual": "MTR_BEL",
+      "parent_morphed": "AUR_DRV_D_ZN11_34",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_BEL_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN11_34_TRIP",
+      "token": "SIG_A6B6357D",
+      "parent_actual": "MTR_BEL",
+      "parent_morphed": "AUR_DRV_D_ZN11_34",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_BEL_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN11_34_RUNFB",
+      "token": "SIG_FE444DFA",
+      "parent_actual": "MTR_BEL",
+      "parent_morphed": "AUR_DRV_D_ZN11_34",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SSD_01_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN12_35_RUNC",
+      "token": "SIG_5C9D1A38",
+      "parent_actual": "MTR_SSD_01",
+      "parent_morphed": "AUR_DRV_D_ZN12_35",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SSD_01_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN12_35_TRIP",
+      "token": "SIG_A0B31F15",
+      "parent_actual": "MTR_SSD_01",
+      "parent_morphed": "AUR_DRV_D_ZN12_35",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SSD_01_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN12_35_RUNFB",
+      "token": "SIG_67D29CE7",
+      "parent_actual": "MTR_SSD_01",
+      "parent_morphed": "AUR_DRV_D_ZN12_35",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SSV_01_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN12_36_RUNC",
+      "token": "SIG_88D83688",
+      "parent_actual": "MTR_SSV_01",
+      "parent_morphed": "AUR_DRV_D_ZN12_36",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SSV_01_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN12_36_TRIP",
+      "token": "SIG_AEC784A9",
+      "parent_actual": "MTR_SSV_01",
+      "parent_morphed": "AUR_DRV_D_ZN12_36",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SSV_01_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN12_36_RUNFB",
+      "token": "SIG_6236B60C",
+      "parent_actual": "MTR_SSV_01",
+      "parent_morphed": "AUR_DRV_D_ZN12_36",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SSD_02_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN12_38_RUNC",
+      "token": "SIG_8A1FDFB9",
+      "parent_actual": "MTR_SSD_02",
+      "parent_morphed": "AUR_DRV_D_ZN12_38",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SSD_02_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN12_38_TRIP",
+      "token": "SIG_0AEBDAA3",
+      "parent_actual": "MTR_SSD_02",
+      "parent_morphed": "AUR_DRV_D_ZN12_38",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SSD_02_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN12_38_RUNFB",
+      "token": "SIG_87B9C3E6",
+      "parent_actual": "MTR_SSD_02",
+      "parent_morphed": "AUR_DRV_D_ZN12_38",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SSV_02_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN12_39_RUNC",
+      "token": "SIG_D4681D06",
+      "parent_actual": "MTR_SSV_02",
+      "parent_morphed": "AUR_DRV_D_ZN12_39",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SSV_02_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN12_39_TRIP",
+      "token": "SIG_B16B626F",
+      "parent_actual": "MTR_SSV_02",
+      "parent_morphed": "AUR_DRV_D_ZN12_39",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SSV_02_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN12_39_RUNFB",
+      "token": "SIG_58B9F42F",
+      "parent_actual": "MTR_SSV_02",
+      "parent_morphed": "AUR_DRV_D_ZN12_39",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SFD_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN13_41_RUNC",
+      "token": "SIG_4CBD8407",
+      "parent_actual": "MTR_SFD",
+      "parent_morphed": "AUR_DRV_D_ZN13_41",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SFD_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN13_41_TRIP",
+      "token": "SIG_4376DC21",
+      "parent_actual": "MTR_SFD",
+      "parent_morphed": "AUR_DRV_D_ZN13_41",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SFD_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN13_41_RUNFB",
+      "token": "SIG_5A285306",
+      "parent_actual": "MTR_SFD",
+      "parent_morphed": "AUR_DRV_D_ZN13_41",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SFA_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN14_42_RUNC",
+      "token": "SIG_F6ADA070",
+      "parent_actual": "MTR_SFA",
+      "parent_morphed": "AUR_DRV_D_ZN14_42",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SFA_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN14_42_TRIP",
+      "token": "SIG_66FB520D",
+      "parent_actual": "MTR_SFA",
+      "parent_morphed": "AUR_DRV_D_ZN14_42",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_SFA_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN14_42_RUNFB",
+      "token": "SIG_3881E4F0",
+      "parent_actual": "MTR_SFA",
+      "parent_morphed": "AUR_DRV_D_ZN14_42",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_DMRO_IN_OPENC": {
+      "morphed_sig": "AUR_VAL_A_ZN15_43_OPENC",
+      "token": "SIG_ED22492B",
+      "parent_actual": "AV_DMRO_IN",
+      "parent_morphed": "AUR_VAL_A_ZN15_43",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_DMRO_IN_OPENFB": {
+      "morphed_sig": "AUR_VAL_A_ZN15_43_OPENFB",
+      "token": "SIG_14FDBB6A",
+      "parent_actual": "AV_DMRO_IN",
+      "parent_morphed": "AUR_VAL_A_ZN15_43",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "AV_DMRO_IN_CLOSEFB": {
+      "morphed_sig": "AUR_VAL_A_ZN15_43_CLOSEFB",
+      "token": "SIG_13CA77E1",
+      "parent_actual": "AV_DMRO_IN",
+      "parent_morphed": "AUR_VAL_A_ZN15_43",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_CLOSED, 0 = OPEN",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_ISA_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN15_44_RUNC",
+      "token": "SIG_8A61C9CB",
+      "parent_actual": "MTR_ISA",
+      "parent_morphed": "AUR_DRV_D_ZN15_44",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_ISA_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN15_44_TRIP",
+      "token": "SIG_B3730EFC",
+      "parent_actual": "MTR_ISA",
+      "parent_morphed": "AUR_DRV_D_ZN15_44",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_ISA_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN15_44_RUNFB",
+      "token": "SIG_11BF3AC0",
+      "parent_actual": "MTR_ISA",
+      "parent_morphed": "AUR_DRV_D_ZN15_44",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_ISP_01_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN15_47_RUNC",
+      "token": "SIG_BBE0C20B",
+      "parent_actual": "MTR_ISP_01",
+      "parent_morphed": "AUR_DRV_D_ZN15_47",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_ISP_01_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN15_47_TRIP",
+      "token": "SIG_A623D90A",
+      "parent_actual": "MTR_ISP_01",
+      "parent_morphed": "AUR_DRV_D_ZN15_47",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_ISP_01_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN15_47_RUNFB",
+      "token": "SIG_61FAEE8F",
+      "parent_actual": "MTR_ISP_01",
+      "parent_morphed": "AUR_DRV_D_ZN15_47",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_ISP_02_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN15_48_RUNC",
+      "token": "SIG_B923FFDB",
+      "parent_actual": "MTR_ISP_02",
+      "parent_morphed": "AUR_DRV_D_ZN15_48",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_ISP_02_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN15_48_TRIP",
+      "token": "SIG_993259F7",
+      "parent_actual": "MTR_ISP_02",
+      "parent_morphed": "AUR_DRV_D_ZN15_48",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_ISP_02_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN15_48_RUNFB",
+      "token": "SIG_C3783E12",
+      "parent_actual": "MTR_ISP_02",
+      "parent_morphed": "AUR_DRV_D_ZN15_48",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_HWP_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN16_51_RUNC",
+      "token": "SIG_4E46334F",
+      "parent_actual": "MTR_HWP",
+      "parent_morphed": "AUR_DRV_D_ZN16_51",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_HWP_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN16_51_TRIP",
+      "token": "SIG_81E621C2",
+      "parent_actual": "MTR_HWP",
+      "parent_morphed": "AUR_DRV_D_ZN16_51",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_HWP_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN16_51_RUNFB",
+      "token": "SIG_CD97E678",
+      "parent_actual": "MTR_HWP",
+      "parent_morphed": "AUR_DRV_D_ZN16_51",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_CTF_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN18_54_RUNC",
+      "token": "SIG_637025E0",
+      "parent_actual": "MTR_CTF",
+      "parent_morphed": "AUR_DRV_D_ZN18_54",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_CTF_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN18_54_TRIP",
+      "token": "SIG_352DC767",
+      "parent_actual": "MTR_CTF",
+      "parent_morphed": "AUR_DRV_D_ZN18_54",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_CTF_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN18_54_RUNFB",
+      "token": "SIG_CF64DF3B",
+      "parent_actual": "MTR_CTF",
+      "parent_morphed": "AUR_DRV_D_ZN18_54",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_CWP_RUNC": {
+      "morphed_sig": "AUR_DRV_D_ZN18_55_RUNC",
+      "token": "SIG_2698FD68",
+      "parent_actual": "MTR_CWP",
+      "parent_morphed": "AUR_DRV_D_ZN18_55",
+      "encoding": "Binary Command: 1 = ACTIVE_CMD, 0 = STOP_CMD",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_CWP_TRIP": {
+      "morphed_sig": "AUR_DRV_D_ZN18_55_TRIP",
+      "token": "SIG_69B9DAE4",
+      "parent_actual": "MTR_CWP",
+      "parent_morphed": "AUR_DRV_D_ZN18_55",
+      "encoding": "Binary Alarm: 1 = TRIPPED_ALARM, 0 = NORMAL",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    },
+    "MTR_CWP_RUNFB": {
+      "morphed_sig": "AUR_DRV_D_ZN18_55_RUNFB",
+      "token": "SIG_F1761170",
+      "parent_actual": "MTR_CWP",
+      "parent_morphed": "AUR_DRV_D_ZN18_55",
+      "encoding": "Binary Feedback: 1 = CONFIRMED_ON, 0 = OFF",
+      "de_morph_rule": "Boolean: true if 1 else false"
+    }
+  },
+  "global_metrics": {
+    "total_active_load_kw": {
+      "morphed_key": "AUR_SYS_TOTAL_PWR",
+      "token": "TK_GLB_PWR01",
+      "description": "Plant Total Active 3-Phase Power Demand",
+      "transform_formula": "V_morphed = V_actual * 4.25  (Scaled power metric)",
+      "reverse_formula": "V_actual = V_morphed / 4.25  (kW)"
+    },
+    "vacuum_system_active": {
+      "morphed_key": "AUR_SYS_VAC_STATE",
+      "token": "TK_GLB_VAC01",
+      "description": "Vacuum System Main State Machine Flag",
+      "transform_formula": "V_morphed = 1 if True else 0",
+      "reverse_formula": "V_actual = True if V_morphed == 1 else False"
+    },
+    "cumulative_production_today_t": {
+      "morphed_key": "AUR_SYS_PROD_TOTAL",
+      "token": "TK_GLB_PRD01",
+      "description": "Total Cumulative Finished Product Discharged",
+      "transform_formula": "V_morphed = V_actual * 100.0  (Points scale)",
+      "reverse_formula": "V_actual = V_morphed / 100.0  (Tonnes)"
+    },
+    "silo_1_weight_t": {
+      "morphed_key": "AUR_SYS_SILO1_WGT",
+      "token": "TK_GLB_SL1W01",
+      "description": "Silo 1 Live Packing Inventory Weight",
+      "transform_formula": "V_morphed = (V_actual / 5.0) * 100.0  (% Fill)",
+      "reverse_formula": "V_actual = (V_morphed / 100.0) * 5.0  (Tonnes)"
+    },
+    "silo_1_state": {
+      "morphed_key": "AUR_SYS_SILO1_STATE",
+      "token": "TK_GLB_SL1S01",
+      "description": "Silo 1 Sequence State Flag",
+      "transform_formula": "STATE_01 = FILLING, STATE_02 = DISCHARGING, STATE_00 = IDLE",
+      "reverse_formula": "Map STATE_01 -> 'FILLING', STATE_02 -> 'DISCHARGING'"
+    },
+    "discharge_screw_active": {
+      "morphed_key": "AUR_SYS_DISCH_ACT",
+      "token": "TK_GLB_DSC01",
+      "description": "Silo Packaging Feed Screw State",
+      "transform_formula": "V_morphed = 1 if Active else 0",
+      "reverse_formula": "V_actual = True if V_morphed == 1 else False"
+    },
+    "active_anomaly": {
+      "morphed_key": "AUR_SYS_ALARM_REG",
+      "token": "TK_GLB_ALM01",
+      "description": "Plant Central Master Alarm Register",
+      "transform_formula": "ERR_0000 = Normal, ERR_XXXX = Active Fault Code",
+      "reverse_formula": "None if V_morphed == 'ERR_0000' else V_morphed"
+    }
+  }
+}

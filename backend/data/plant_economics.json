@@ -1,0 +1,11 @@
+{
+  "cane_price_inr_per_kg": 3.7,
+  "product_sale_price_inr_per_kg": 67.0,
+  "electricity_tariff_inr_per_kwh": 5.5,
+  "steam_cost_inr_per_kg": 3.2,
+  "target_recovery_pct": 9.000000000000004,
+  "benchmark_sec_kwh_per_ton": 3.2,
+  "contract_demand_limit_kw": 140.0,
+  "last_updated": "2026-11-30T09:22:21Z",
+  "updated_by": "Worker_14"
+}
